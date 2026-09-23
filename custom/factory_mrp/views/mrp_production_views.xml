@@ -18,4 +18,26 @@
             </xpath>
         </field>
     </record>
+
+    <record id="mrp_production_tree_view_inherit_factory" model="ir.ui.view">
+        <field name="name">mrp.production.list.inherit.factory</field>
+        <field name="model">mrp.production</field>
+        <field name="inherit_id" ref="mrp.mrp_production_tree_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='state']" position="replace">
+                <field name="state"
+                       widget="badge"
+                       decoration-o_factory_badge_success="state == 'done'"
+                       decoration-o_factory_badge_warning="state == 'to_close'"
+                       decoration-o_factory_badge_info="state in ('confirmed', 'progress')"
+                       decoration-o_factory_badge_muted="state in ('draft', 'cancel')"
+                       optional="show"/>
+            </xpath>
+            <xpath expr="//field[@name='user_id']" position="attributes">
+                <attribute name="widget">image</attribute>
+                <attribute name="class">o_factory_avatar</attribute>
+                <attribute name="options">{'preview_image': 'avatar_128'}</attribute>
+            </xpath>
+        </field>
+    </record>
 </odoo>
