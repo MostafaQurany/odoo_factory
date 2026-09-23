@@ -1,0 +1,87 @@
+// ============================================================================
+// Factory Platform Theme Layer
+// Palette variables & pill status badges for backend views
+// ============================================================================
+
+:root {
+    // Palette matching Odoo's native btn-success, btn-warning, btn-info, text-muted
+    --factory-palette-success: #198754;
+    --factory-palette-warning: #ffc107;
+    --factory-palette-info: #0dcaf0;
+    --factory-palette-muted: #6c757d;
+
+    // Palette aliases
+    --factory-color-success: var(--factory-palette-success);
+    --factory-color-warning: var(--factory-palette-warning);
+    --factory-color-info: var(--factory-palette-info);
+    --factory-color-muted: var(--factory-palette-muted);
+
+    --factory-success: var(--factory-palette-success);
+    --factory-warning: var(--factory-palette-warning);
+    --factory-info: var(--factory-palette-info);
+    --factory-muted: var(--factory-palette-muted);
+
+    // Pill badge colors (slightly more saturated than default badges for clarity)
+    --factory-badge-success-bg: #16a34a;
+    --factory-badge-success-color: #ffffff;
+
+    --factory-badge-warning-bg: #f59e0b;
+    --factory-badge-warning-color: #1f2937;
+
+    --factory-badge-info-bg: #0284c7;
+    --factory-badge-info-color: #ffffff;
+
+    --factory-badge-muted-bg: #6c757d;
+    --factory-badge-muted-color: #ffffff;
+}
+
+// ----------------------------------------------------------------------------
+// Pill status badges
+// ----------------------------------------------------------------------------
+.o_factory_badge_success,
+.o_factory_badge_warning,
+.o_factory_badge_info,
+.o_factory_badge_muted {
+    display: inline-block;
+    border-radius: 1em;
+    padding: 0.15em 0.75em;
+    font-size: 0.75em;
+    font-weight: 700;
+    line-height: 1.25;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: baseline;
+    border: none;
+}
+
+.o_factory_badge_success {
+    background-color: var(--factory-badge-success-bg);
+    color: var(--factory-badge-success-color);
+}
+
+.o_factory_badge_warning {
+    background-color: var(--factory-badge-warning-bg);
+    color: var(--factory-badge-warning-color);
+}
+
+.o_factory_badge_info {
+    background-color: var(--factory-badge-info-bg);
+    color: var(--factory-badge-info-color);
+}
+
+.o_factory_badge_muted {
+    background-color: var(--factory-badge-muted-bg);
+    color: var(--factory-badge-muted-color);
+}
+
+// Support when used alongside Odoo's native .badge class
+.badge {
+    &.o_factory_badge_success,
+    &.o_factory_badge_warning,
+    &.o_factory_badge_info,
+    &.o_factory_badge_muted {
+        border-radius: 1em;
+        padding: 0.15em 0.75em;
+        border: none;
+    }
+}

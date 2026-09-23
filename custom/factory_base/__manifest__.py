@@ -16,6 +16,12 @@
         'views/res_company_views.xml',
         'views/factory_menus.xml',
     ],
+    'assets': {
+        'web.assets_backend': [
+            'factory_base/static/src/scss/factory_theme.scss',
+            'factory_base/static/src/scss/factory_list.scss',
+        ],
+    },
     'installable': True,
     'application': True,
     'auto_install': False,

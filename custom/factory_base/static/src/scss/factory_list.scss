@@ -1,0 +1,47 @@
+// ============================================================================
+// Factory Platform List View Polish
+// Avatar styling and list view header/row spacing
+// ============================================================================
+
+// Circular avatar styling for list views
+.o_factory_avatar {
+    width: 28px;
+    height: 28px;
+    min-width: 28px;
+    min-height: 28px;
+    max-width: 28px;
+    max-height: 28px;
+    border-radius: 50%;
+    object-fit: cover;
+    overflow: hidden;
+    display: inline-block;
+    vertical-align: middle;
+
+    // Handles <field widget="image" class="o_factory_avatar"/> where .o_factory_avatar
+    // wraps an <img> tag rendered by Odoo's ImageField component
+    img,
+    > img {
+        width: 28px;
+        height: 28px;
+        border-radius: 50%;
+        object-fit: cover;
+        display: block;
+    }
+}
+
+// Modest header and row spacing polish for list views
+.o_list_view {
+    .o_list_table {
+        thead > tr > th {
+            padding-top: 0.5rem;
+            padding-bottom: 0.5rem;
+            vertical-align: middle;
+        }
+
+        tbody > tr > td {
+            padding-top: 0.4rem;
+            padding-bottom: 0.4rem;
+            vertical-align: middle;
+        }
+    }
+}
