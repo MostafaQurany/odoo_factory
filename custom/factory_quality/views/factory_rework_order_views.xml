@@ -4,14 +4,19 @@
         <field name="name">factory.rework.order.list</field>
         <field name="model">factory.rework.order</field>
         <field name="arch" type="xml">
-            <list string="Rework Orders" decoration-info="state == 'draft'" decoration-warning="state == 'in_progress'" decoration-success="state == 'done'" decoration-danger="state == 'scrapped'">
+            <list string="Rework Orders">
                 <field name="name"/>
                 <field name="product_id"/>
                 <field name="lot_id"/>
                 <field name="rework_qty"/>
                 <field name="workcenter_id"/>
                 <field name="operator_id"/>
-                <field name="state"/>
+                <field name="state"
+                       widget="badge"
+                       decoration-o_factory_badge_success="state == 'done'"
+                       decoration-o_factory_badge_info="state == 'in_progress'"
+                       decoration-o_factory_badge_warning="state == 'reinspected'"
+                       decoration-o_factory_badge_muted="state in ('draft', 'scrapped')"/>
             </list>
         </field>
     </record>

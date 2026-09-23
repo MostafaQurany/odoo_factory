@@ -11,4 +11,18 @@
             </xpath>
         </field>
     </record>
+
+    <record id="stock_scrap_tree_view_inherit_factory" model="ir.ui.view">
+        <field name="name">stock.scrap.list.inherit.factory</field>
+        <field name="model">stock.scrap</field>
+        <field name="inherit_id" ref="stock.stock_scrap_tree_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='state']" position="replace">
+                <field name="state"
+                       widget="badge"
+                       decoration-o_factory_badge_success="state == 'done'"
+                       decoration-o_factory_badge_muted="state in ('draft', 'cancel')"/>
+            </xpath>
+        </field>
+    </record>
 </odoo>
