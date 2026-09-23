@@ -13,10 +13,10 @@
                 <field name="operator_id"/>
                 <field name="state"
                        widget="badge"
-                       decoration-o_factory_badge_success="state == 'done'"
-                       decoration-o_factory_badge_info="state == 'in_progress'"
-                       decoration-o_factory_badge_warning="state == 'reinspected'"
-                       decoration-o_factory_badge_muted="state in ('draft', 'scrapped')"/>
+                       decoration-success="state == 'done'"
+                       decoration-info="state == 'in_progress'"
+                       decoration-warning="state == 'reinspected'"
+                       decoration-muted="state in ('draft', 'scrapped')"/>
             </list>
         </field>
     </record>

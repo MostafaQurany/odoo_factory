@@ -40,10 +40,10 @@
             <xpath expr="//field[@name='state']" position="before">
                 <field name="factory_disposition"
                        widget="badge"
-                       decoration-o_factory_badge_success="factory_disposition == 'pass'"
-                       decoration-o_factory_badge_warning="factory_disposition == 'hold'"
-                       decoration-o_factory_badge_info="factory_disposition == 'rework'"
-                       decoration-o_factory_badge_muted="factory_disposition == 'scrap'"/>
+                       decoration-success="factory_disposition == 'pass'"
+                       decoration-warning="factory_disposition == 'hold'"
+                       decoration-info="factory_disposition == 'rework'"
+                       decoration-muted="factory_disposition == 'scrap'"/>
             </xpath>
         </field>
     </record>

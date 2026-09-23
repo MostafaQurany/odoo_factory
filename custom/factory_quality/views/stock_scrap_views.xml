@@ -20,8 +20,8 @@
             <xpath expr="//field[@name='state']" position="replace">
                 <field name="state"
                        widget="badge"
-                       decoration-o_factory_badge_success="state == 'done'"
-                       decoration-o_factory_badge_muted="state in ('draft', 'cancel')"/>
+                       decoration-success="state == 'done'"
+                       decoration-muted="state in ('draft', 'cancel')"/>
             </xpath>
         </field>
     </record>
